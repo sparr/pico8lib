@@ -62,7 +62,7 @@ The best place to chat with other PICO-8 developers is on the [PICO-8 Discord](h
 ### Libraries
 * [pico8-missing-builtins](https://github.com/adamscott/pico8-missing-builtins)
 * [Lib-Pico8](https://github.com/clowerweb/Lib-Pico8)
-* https://github.com/0xcafed00d/pico-8-games/blob/master/lib/
+* https://github.com/sparr/0xcafed00d-pico-8-games/blob/master/lib/
 
 ### Game engine implementations
 * https://github.com/jkingsDigiPen/pico-game/tree/master/carts/game0
